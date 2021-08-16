@@ -1,6 +1,7 @@
 === '''Welcome to the PIC-Model-Train-Speedometer wiki!''' ===
 
 Wiki menu
-  [[https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/wiki/Configuration-using-the-menu|Menu Config]]
 
-  [[Parts_list|Required parts]]
+[[Menu Config]]
+
+[[Parts_list|Required parts]]
