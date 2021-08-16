@@ -145,7 +145,7 @@ A0		5
 
 Double check the wires above, it's a bit of a rats nest so be careful! Plug the Arduinio USB cable into your PC. The Arduino should start as normal. Open a command prompt and change directory to the directory containing the PPP.EXE program (if you used c:\prog, it will be cd c:\prog\sw)
 
-Running the pp3 program
+### **Running the pp3 program**
 
 You can now test the connection to the PIC, with:
 
@@ -156,6 +156,41 @@ You should see something indicating the comm port is being opened the the device
 
 If you get an error for the com port check you have the right one! If the device id is returned as 0000 then you need to check your wiring is ok.
 
+### **The sensors**
+
+These are pre-made infra-red sensors made for Arduino experiments, very common on the likes of Ebay etc.
+
+They have three pins on them:
+
+1 VCC
+2 GND
+3 OUT
+These connect to the PCB, one sensor on each of H3 and H4, like this:
+
+Sensor	PCB
+GND	3 GND
+VCC	2 +V
+OUT	1 S
+
+**### Modify the sensors**
+
+I strongly recommend you fit a small piece of stiff card between the LED and IR sensor, as shown above. Use some heat shrink tubing to reduce the effect of ambient light on the sensor. By doing this you can increase the reliability and range of the sensor. I also (optionally) bent the IR/LED over at 90 degrees, for me this made positioning them easier. See pictures above.
+
+**### Connections**
+
+You can use ready made cables for these or you can make your own using dupont headers and female connectors. Unless you need to detach the cables from the sensor end it's just as easy to solder the wires directly on the board, use some heat shrink tubing to give the wires more strength and prevents shorts.
+
+You can do the same on the PCB end, especially if you are going to mount it "under your layout" and not in a box.
+
+I used 10 way ribbon cable, split down into 3way+3way+4way (2 sensors and 1 LED display). Try to keep the lengths as short as possible, it should be fine up to 3 metres (mine is using 1.5M + 2.5M + 0.5M for the first, second sensors and then the display).
+
+When you have positioned the sensors, you can use any them you like. They have to be close to the track (prox 2 CM) and in a position that the train will be the only thing to reflect the light. For example one inside the scenery at the exit to a tunnel or at the start/end of a platform etc. You can even drill up under the track and position them so they are active through the gaps in the track.
+
+If you are not going to leave the speedo permanently on the layout or you are using it to check different parts of the layout, then mount the sensors on a strip of wood at 30cm apart. You can then put this on the layout temporarily to measure the speed at different locations.
+
+### **Adjust the sensors**
+
+To get reliable sensing of the train you need to adjust the sensitivity of each sensor. This is a simple task. Using a small screwdriver turn the preset resistor on the sensor until the "OUT" Led on it turns on, then back of the preset until it goes out. By careful adjustment you should be able to get the sensor to trigger OK at a distance of up to 5cm or so. HOWEVER be aware that ambient light will effect this and can cause false triggering, it's better to go for the minimum required setting for your layout - most likely around 2-3CM.
 If all is well you can program the chip with this command (don't forget the HEX file has to be in the same directory and you need to use the correct com port)
 
 pp3.exe -c COM30 -s 1700 -t 18f47q10 hexfile.HEX
