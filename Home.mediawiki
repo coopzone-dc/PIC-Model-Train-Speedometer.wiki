@@ -24,3 +24,5 @@ Jump to how to change the settings using the inbuilt menu. [[Menu Config|Using t
 
 [[Adjust_sensors|Adjust the sensors]]
 
+[[Menu Config|Using the menu]]
+
