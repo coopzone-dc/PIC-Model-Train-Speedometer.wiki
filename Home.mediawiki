@@ -17,3 +17,10 @@ Jump to how to change the settings using the inbuilt menu. [[Menu Config|Using t
 [[Using_a-p-prog|Using a-p-prog]]
 
 [[Connecting_the_PIC|Connecting the PIC for programming]]
+
+[[The_Sensors|Sensors and using them]]
+
+[[Connections|Connections]]
+
+[[Adjust_sensors|Adjust the sensors]]
+
