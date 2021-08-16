@@ -11,3 +11,9 @@ Jump to how to change the settings using the inbuilt menu. [[Menu Config|Using t
 [[board|Board Assembly]]
 
 [[Firsttest|First Testing]]
+
+[[Progam_the_pic|Pic Programming]]
+
+[[Using_a-p-prog|Using a-p-prog]]
+
+[[Connecting_the_PIC|Connecting the PIC for programming]]
