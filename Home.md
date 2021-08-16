@@ -1,5 +1,7 @@
 # Welcome to the PIC-Model-Train-Speedometer wiki!
 
+Using the menu system on a built device. [https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/wiki/Configuration-using-the-menu](Menu Config)
+
 ### **Supplies, if you decide to build it yourself.**
 
 A PCB for the project or strip board to suite. A Gerber file can be found in the files section.
