@@ -2,7 +2,7 @@
 
 Using the menu system on a built device.
 
-[[https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/wiki/Configuration-using-the-menu]]Menu Config
+[[https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/wiki/Configuration-using-the-menu|Menu Config]]
 
 ### **Supplies, if you decide to build it yourself.**
 
