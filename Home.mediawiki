@@ -4,8 +4,10 @@ Wiki menu
 
 Jump to how to change the settings using the inbuilt menu. [[Menu Config|Using the menu]]
 
-Main Pages
+'''Main Pages
 
 [[Parts_list|Required parts]]
 
 [[board|Board Assembly]]
+
+[[Firsttest|First Testing]]
