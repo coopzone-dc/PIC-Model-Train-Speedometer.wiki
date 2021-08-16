@@ -125,9 +125,9 @@ This corrects an error in the original file for the device ID of the 18F47Q10 pi
 
 **At this stage only power the PCB using the arduino, do not connect any other power source to it. During the initial wiring leave the Arduino unplugged.**
 
+![Arduino PIC programmer](https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/blob/main/wiki/arduino-pic.jpg)
 
-
-The above pictures show my "home-made" arduino connected to the board, as described bellow. Any arduino uno etc can be used. See the documents of Github mentioned above.
+The above pictures show my "home-made" Arduino connected to the board, as described bellow. Any Arduino uno etc can be used. See the documents of Github mentioned above.
 
 The other picture is a screen shot of my linux machine running the commands below, it works on windows just the same, but with different comm port names.
 
