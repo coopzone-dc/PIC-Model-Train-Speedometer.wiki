@@ -36,6 +36,7 @@ LM1117 5.0v regulator
 ### **Board Assembly**
 
 1, Starting with Voltage regulator, this is the only SMD (surface mount device), the good news is it's quite a large device and is a very easy SMD part to solder. As with most SMD parts the trick is having three hands, one to hold the part in place, one for the solder and the last for the soldering iron. What you don't have three hands? No problem! I suggest you use either a clothes peg to hold it or just some sticky tape to hold it in place.
+
 ![SMD Voltage Reg](https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/blob/main/wiki/board-v-reg.jpg)
 
 2, Next the resistor R1, it's a normal through hole device, like all the others. Solder in place and trim the leads.
