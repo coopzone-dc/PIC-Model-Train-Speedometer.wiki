@@ -49,8 +49,44 @@ LM1117 5.0v regulator
 
 6, Next the headers for the sensors, display and ICSP. I recommend a touch of solder on one pin to hold the header in place, not enough to be a complete joint it only needs to stop the header falling out of place . then re-heat this solder and adjust the position slightly to make sure the pins are vertical. It's a bit fiddly once you get the pins vertical solder the remaining pins and finally add a very small amount of solder the the pin you used to align the header with - this prevents it being a dry joint where it was re-heated.
 
-As at alternative you can use the trusty clothes peg (not tape it ,melts!) to hold the pins in place. See photo.
+As at alternative you can use the trusty clothes peg (if you use tape, be carful, it melts!) to hold the pins in place.
 
-7, Now it's the Power connector, again a straight forward through-hole device.
+7, Now it's the Power connector, again a straight forward through-hole device. Or if you decide it's not needed you can use the holes for soldering wires it place.
 
-8, Finally the 40-pin socket. Either use the hold with a little solder or the clothes peg to keep it in place while you solder it.
+8, Finally the 40-pin socket. Either use the "hold in place with a little solder of two pins" or the "clothes peg" to keep it in place while you solder it.
+
+### **Initial Tests**
+
+You should first do a visual check to make sure you have no shorts or dry joints on your PCB. Check the orientation of capacitors / led / diode etc.
+
+Refer to the Circuit/pcb layout in the files section for component numbering etc.
+
+Assuming it all looks good. Check the power is correct BEFORE you put the PIC chip in the board.
+
+Check:
+
+Voltage across C3 (47-100uf) it should be the same as your PSU (between 7v-14v).
+
+Voltage across C4 (another 47-100uf) if should be 5.0 volts.
+
+Voltage from pin 32 /31 and pin 12/13, again it should be 5.0 volts
+
+Voltage on pins 2/3 on the header ICSP, again 5.0 volts.
+
+You can also check other 5v pins (sensor connectors and display connector). Just to be sure.
+
+Time to power off and insert the PIC chip. Be carful 40 pin devices can be tricky to get into sockets.
+
+Power on and check a few voltages again. If it's the same as above(C3 may drop a little) if the readings are wrong power off and double check the PIC is in correctly
+
+**### Program the PIC**
+
+Download the correct .hex file for your PIC chip from the files section.
+
+Or you can download a zipped up project for the Microchip X ide (version 4.45 and above) from the files section.
+
+If you decide to compile the project yourself (the exact workings of microchip's X ide is beyond this article) export the .HEX file to a known location on your computer.
+
+If you download the .HEX file ready compiled, save it to a known location on your computer.
+
+I'm only going to describe the Arduino method of programming the PIC chip here, if your using SNAP or PICKIT I assume you already know what to do.
