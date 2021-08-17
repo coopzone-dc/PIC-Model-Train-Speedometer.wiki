@@ -25,7 +25,7 @@ YELLOW – Sensors, the sensors only use 3 of the pins on the PCB, connected lik
 
 BLUE – Display connector, refer to this addition picture showing the pins at the back of the display board. The cable has 4 separate plugs at one end for the display board and a 4pin plug for the PCB header.
 
-
+![Display](https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/blob/main/wiki/display_board.png)
 Pin connections:
 
 	Pin 	Display 	PCB
