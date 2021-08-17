@@ -28,11 +28,11 @@ BLUE – Display connector, refer to this addition picture showing the pins at t
 
 Pin connections:
 
-Pin 	Display 	PCB
-1	GND		GND
-2	CLK		CLK
-3	VCC		+V
-4	DATA		DIO
+	Pin 	Display 	PCB
+	1	GND		GND
+	2	CLK		CLK
+	3	VCC		+V
+	4	DATA		DIO
 
 Be carful and double check these connections before you power up.
 
