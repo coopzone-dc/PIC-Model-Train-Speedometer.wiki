@@ -12,8 +12,7 @@ When you have positioned the sensors, you can use any them you like. They have t
 If you are not going to leave the speedo permanently on the layout or you are using it to check different parts of the layout, then mount the sensors on a strip of wood at 30cm apart. You can then put this on the layout temporarily to measure the speed at different locations.
 
 Refer to the picture bellow for a general idea of what cables go where. The sensors are identical and you can connect them to either input.
-
-
+![PCB](https://github.com/coopzone-dc/PIC-Model-Train-Speedometer/blob/main/wiki/pcb-layout.png)
 
 RED – power connector
 
